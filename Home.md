@@ -33,3 +33,7 @@ their flash pieces, to get inspiration for a spontaneous tattoo. With InkedIn, g
 * Google authentication
 * Google events
 * Flutter/FlutterFlow
+
+# Architecture
+* The app has 10 pages in total, that includes, user profile, user settings, artist display page, artist profile, business account setup, log in page, sign up page, user account set up, and lastly, an explore page. 
+* The user is prompted with a sign up page where an email field, two password fields, and a check box that identifies if a user is an artist or not. At the bottom of the page is a link where a user can log in if they already have an account. Once the user has filled out the fields, they can click the "sign up button". Once the sign up button is clicked, the user's information is sent to a firebase 
