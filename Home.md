@@ -32,4 +32,4 @@ their flash pieces, to get inspiration for a spontaneous tattoo. With InkedIn, g
 * Google A/B Testing
 * Google authentication
 * Google events
-* Google Flutter/FlutterFlow
+* Flutter/FlutterFlow
