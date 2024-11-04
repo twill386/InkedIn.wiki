@@ -9,3 +9,27 @@ artists who have their status set to “available” making it easy for users to
 their flash pieces, to get inspiration for a spontaneous tattoo. With InkedIn, getting a convenient, spontaneous, and hassle free tattoo has never been easier.
 
 ## Features
+
+### User side features: 
+* view artist availability
+* browse pieces from various artists
+* save pieces into their own profile
+* book appointments with the artist they choose
+* leave reviews after appointments
+* search artist feature
+
+### Artist side features:
+* upload/delete images to flash pieces
+* upload/delete images to portfolio
+* toggle instant availability on/off
+* set availability times
+* cancel appointments
+
+## Technologies used
+
+* Google Firebase
+> firestore
+> A/B Testing
+> authentication
+> events
+* Flutter/FlutterFlow
