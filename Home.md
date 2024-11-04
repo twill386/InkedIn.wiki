@@ -28,8 +28,8 @@ their flash pieces, to get inspiration for a spontaneous tattoo. With InkedIn, g
 ## Technologies used
 
 * Google Firebase
-> firestore
-> A/B Testing
-> authentication
-> events
-* Flutter/FlutterFlow
+* Google firestore
+* Google A/B Testing
+* Google authentication
+* Google events
+* Google Flutter/FlutterFlow
