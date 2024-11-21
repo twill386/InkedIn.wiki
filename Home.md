@@ -41,3 +41,4 @@ their flash pieces, to get inspiration for a spontaneous tattoo. With InkedIn, g
 
 On the Explore page, users can view posts, click on them, and interact with posters by viewing their profiles and booking details. Artists have enhanced functionality within the application. They can toggle an "Available for Immediate Booking" option to indicate their availability and upload flash pieces or portfolio items, which are stored securely on Firebase. These pieces are then displayed on their profiles for other users to view. Additionally, artists can manage their schedules by reviewing upcoming appointments directly within the platform
 ### Architecture Diagram
+![InkedIn logo](https://github.com/twilltheslainshepard/InkedIn/blob/main/docs/src/arch1)
