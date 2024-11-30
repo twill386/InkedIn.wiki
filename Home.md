@@ -54,3 +54,6 @@ their flash pieces, to get inspiration for a spontaneous tattoo. With InkedIn, g
 ![wireframe](https://github.com/twilltheslainshepard/InkedIn/blob/main/docs/src/sketch/visual2.png)
 ![wireframe](https://github.com/twilltheslainshepard/InkedIn/blob/main/docs/src/sketch/visual3.png)
 ![wireframe](https://github.com/twilltheslainshepard/InkedIn/blob/main/docs/src/sketch/visual4.png)
+
+###Flowchart
+![Flowchart.008.png](https://github.com/twilltheslainshepard/InkedIn/blob/main/docs/src/Flowchart.008.png)
