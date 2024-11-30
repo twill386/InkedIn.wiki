@@ -35,7 +35,6 @@ their flash pieces, to get inspiration for a spontaneous tattoo. With InkedIn, g
 * Flutter/FlutterFlow
 
 # Architecture
-### Purpose
 * 
 ### Architecture Diagram
 ![InkedIn logo](https://github.com/twilltheslainshepard/InkedIn/blob/main/docs/src/arch1.1.png)
@@ -45,7 +44,6 @@ their flash pieces, to get inspiration for a spontaneous tattoo. With InkedIn, g
 ![InkedIn logo](https://github.com/twilltheslainshepard/InkedIn/blob/main/docs/src/arch3.png)
 
 # UX flow
-### Purpose
 * The app has 12 in total, that includes, user profile, user settings, artist display page, artist profile, artist settings, business account setup, log in page, sign up page, user account set up, post page, and lastly, an explore page. 
 * The user is prompted with a sign up page where an email field, two password fields, and a check box that identifies if a user is an artist or not. At the bottom of the page is a link where a user can log in if they already have an account. Once the user has filled out the fields, they can click the "sign up button". Once the sign up button is clicked, the user's information is sent to a firebase for authentication. If the authentication is successful, the user is redirected based on their role. Regular users are sent directly to the Explore page, where they can view posts, click on them to see details, and access the booking information of the poster. If the user is an artist, they are redirected to an onboarding page where they must input additional information, including their business name, business address, birth date, and tattoo license.
 
