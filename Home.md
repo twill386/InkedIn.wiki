@@ -35,7 +35,6 @@ their flash pieces, to get inspiration for a spontaneous tattoo. With InkedIn, g
 * Flutter/FlutterFlow
 
 # Architecture
-* 
 ### Architecture Diagram
 ![Architecture diagram](https://github.com/twilltheslainshepard/InkedIn/blob/main/docs/src/arch1.1.png)
 ### Frontend Architecture
