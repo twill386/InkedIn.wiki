@@ -10,7 +10,7 @@
 ### Firebase Firestore 
 * The app's database is entirely managed through firebase firestore. There are three collections: artist flash post, artist portfolio post, and users. For the artists flash post and artist portfolio post, only users who have the "business account" boolean set to true are allowed to read, write, and edit the documents. Lastly is the users collection, only authenticated users can read, write, and delete documents. 
 
-#Analytics 
+# Analytics/Metrics
 
 ### Firebase analytics metrics are collected in order to gauge user satisfaction, feedback, and improvement recommendations. 
 * Please refer to our [Metrics section](https://github.com/twilltheslainshepard/InkedIn/wiki/Metrics) for a more detailed explanation on how we collect data. 
