@@ -33,4 +33,5 @@ their flash pieces, to get inspiration for a spontaneous tattoo. With InkedIn, g
 * Google authentication
 * Google events
 * Flutter/FlutterFlow
+* SendGrid Email API
 
