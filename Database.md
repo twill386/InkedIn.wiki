@@ -1,5 +1,5 @@
 # Database schema
-![databaseSchema](https://github.com/twilltheslainshepard/InkedIn/blob/main/docs/src/DS.001.png)
+![databaseSchema](https://github.com/twilltheslainshepard/InkedIn/blob/main/docs/src/dataBaseSchemaRev.png)
 ### Collections and Documents
 
 * The regular user's collection has two parts which is business and regular user. Each part is distinguished by the account type field. Apart from that, the collections have uniform fields which are: address, birthday, created time, display name, email, photo url, and uid. The regular user's collection is stand alone, it does not tie with other collections. 
