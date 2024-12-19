@@ -7,3 +7,6 @@
 ![API2](https://github.com/twilltheslainshepard/InkedIn/blob/main/docs/src/APIStuff/API2.png)
 ### Successful account creation
 ![API#](https://github.com/twilltheslainshepard/InkedIn/blob/main/docs/src/APIStuff/API3.png)
+
+### Authentication 
+* Our API uses API keys which is stored in a .env file for security. 
